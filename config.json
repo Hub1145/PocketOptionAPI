@@ -1,0 +1,14 @@
+{
+    "telegram": {
+        "api_id": "",
+        "api_hash": "",
+        "channel_id": ""
+    },
+    "pocket_option": {
+        "ssid": "",
+        "is_demo": true
+    },
+    "trading": {
+        "trade_amount": 1
+    }
+}
